@@ -1,0 +1,11 @@
+# File robots.txt untuk amankan indexing dan memperbolehkan spider merayap ke situs pendaftaran
+
+User-agent: *
+Allow: /
+
+# Mencegah index pada aset mentah (bisa diakses langsung jika dibutuhkan, tapi tidak diindeks)
+Disallow: /assets/css/
+Disallow: /assets/js/
+
+# Tautan lokasi sitemap ke mesin pencari
+Sitemap: https://www.alamasri-camping.com/sitemap.xml
